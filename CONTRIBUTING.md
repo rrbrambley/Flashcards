@@ -59,7 +59,7 @@ CI runs the fast checks (ktlint, JVM tests, web) on every relevant PR, **path-ga
 only when its area changed (see `.github/workflows/ci.yml`). The two expensive native jobs — Android
 instrumented (emulator) and iOS (macOS) — are **opt-in**: add a `ci:android` / `ci:ios` / `ci:native`
 label to the PR (or run them locally) when you want device/simulator verification. Kotlin style is
-enforced by [ktlint](https://pinterest.github.io/ktlint/) (configured in `.editorconfig`).
+enforced by [ktlint](https://ktlint.github.io/ktlint/) (configured in `.editorconfig`).
 
 - Keep changes focused and described in the PR body.
 - **Never commit secrets** or account-specific identifiers. Personal config goes in
